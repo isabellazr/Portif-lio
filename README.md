@@ -1,6 +1,6 @@
 ![Isabella Zeferino Rodrigues — Segurança da Informação](./banner.svg)
 
-Estudo Segurança da Informação e busco uma oportunidade de estágio. Neste portfólio, apresento minha trajetória em suporte técnico e administração, minha formação e os projetos que desenvolvi para resolver problemas do dia a dia.
+Estudo Segurança da Informação e busco uma oportunidade de estágio em tecnologia. Neste portfólio, apresento minha trajetória em suporte técnico e administração, minha formação e os projetos que desenvolvi para resolver problemas do dia a dia.
 
 ## Projetos
 
