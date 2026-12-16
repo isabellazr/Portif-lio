@@ -4,6 +4,7 @@ Estudo Segurança da Informação e busco uma oportunidade de estágio. Neste po
 
 ## Projetos
 
+- [**Protege Digital**](https://github.com/isabellazr/protege-digital) — projeto acadêmico de Segurança da Informação com quiz sobre golpes e análise educativa de links no navegador.
 - [Organizador de Downloads](https://github.com/isabellazr/python-downloads-organizer) — automatiza a separação de arquivos por extensão com Python.
 - [Lista de Decoração da Casa](https://github.com/isabellazr/lista_decoracao_casa) — permite montar uma lista de compras compartilhada e acompanhar alterações em tempo real.
 
